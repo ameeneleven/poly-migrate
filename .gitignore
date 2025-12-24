@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environments
+.venv/
+venv/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Mac files
+__MACOSX/
+
+# IDEs
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Large media
+*.mp4
+
+# Misc
+*.env
+.DS_Store
